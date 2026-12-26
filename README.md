@@ -134,6 +134,6 @@ The Redis caching implementation achieved a 75.81% reduction in average server-s
 
 ## Author
 
-Jeevarathinam P
+Abinaya Shree C
 
 Backend Development Intern – Prodigy InfoTech
