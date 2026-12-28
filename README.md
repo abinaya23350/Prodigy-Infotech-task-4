@@ -4,7 +4,7 @@
 
 **Task:** 04 – Redis Caching
 
-**Developer:** Jeevarathinam P
+
 
 ## Project Overview
 
